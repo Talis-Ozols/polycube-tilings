@@ -81,3 +81,8 @@ plot_tiling(tiling)
 
 tiling = Partial_Monotiling("colored cross metareplacement", thick_cross.replace_cubes_by_tile(thick_cross), [(0,0,0), (0,0,16), (0,16,0), (16,0,0), (0,0,-16), (0,-16,0), (-16,0,0)])
 plot_tiling(tiling)
+
+tiling = Partial_Monotiling("across tiling", cross.replace_cubes_by_tile(thick_cross), [(0,0,0), (4,4,4), (-4,-4,-4), (2,2,-2), (-2,-2,2)])
+plot_tiling(tiling)
+tiling = Partial_Monotiling("straight tiling", cross.replace_cubes_by_tile(thick_cross), [(0,0,0), (4,4,4), (-4,-4,-4), (2,2,2), (-2,-2,-2)])
+plot_tiling(tiling)
